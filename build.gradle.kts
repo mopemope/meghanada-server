@@ -14,7 +14,7 @@ repositories {
 }
 
 googleJavaFormat {
-    toolVersion = "1.7"
+    toolVersion = "1.37.0"
     exclude("server/src/test/resources/*")
     exclude("server/out/*")
     exclude("src/test/resources/*")
