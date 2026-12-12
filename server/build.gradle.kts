@@ -62,7 +62,7 @@ dependencies {
     implementation("commons-cli:commons-cli:1.4")
     implementation("org.gradle:gradle-tooling-api:$gradleVersion")
     implementation("com.google.guava:guava:31.0.1-jre")
-    implementation("org.ow2.asm:asm:9.2")
+    implementation("org.ow2.asm:asm:9.11.1")
     implementation("com.typesafe:config:1.4.1")
     implementation("org.atteo:evo-inflector:1.3")
 
